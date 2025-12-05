@@ -1,0 +1,134 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+body {
+  background-color: #f4f5fc;
+}
+main {
+  flex-shrink: 0;
+  margin-top: 20px;
+  padding-right: 150px;
+  padding-left: 150px;
+}
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 40px;
+  padding-right: 180px;
+  padding-left: 180px;
+}
+.button-start {
+  background-color: #13183f;
+  color: white;
+  border-radius: 30px;
+  padding: 8px 20px 8px 20px;
+  font-size: medium;
+  font-weight: 600;
+  cursor: pointer;
+}
+.button-start:hover {
+  background-color: #666ca3;
+  border-color: #666ca3;
+}
+.logo {
+  width: 80px;
+  height: 20px;
+}
+
+.section-one {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  flex-shrink: 0;
+  margin-top: 20px;
+}
+h1 {
+  margin-top: -100px;
+  margin-bottom: 50px;
+  font-size: 55px;
+  font-weight: bolder;
+}
+.caption {
+  color: #83869a;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+.button-two {
+  padding: 20px 30px 20px 30px;
+  border-radius: 30px;
+  border: 2px solid black;
+  cursor: pointer;
+  color: white;
+  font-size: medium;
+  font-weight: bold;
+  background: linear-gradient(to top, #f02aa6, #ff6f48);
+}
+.img-hero {
+  position: relative;
+  left: 20px;
+  bottom: 50px;
+}
+#section-two {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  flex-wrap: wrap;
+  margin-left: 50px;
+}
+#style {
+  width: 380px;
+  height: 250px;
+  border: 2px solid bisque;
+  background: linear-gradient(to top, #f02aa6, #ff6f48);
+  border-radius: 10px;
+  padding-top: 60px;
+  padding-left: 40px;
+  font-size: xx-large;
+  color: white;
+  font-weight: bold;
+  margin-right: 25px;
+  margin-bottom: 60px;
+}
+
+.style-two {
+  margin-right: 25px;
+  margin-bottom: 60px;
+  width: 380px;
+  height: 250px;
+  border: 2px solid bisque;
+  background-color: white;
+  border-radius: 10px;
+  border: white;
+  padding-top: 40px;
+  padding-left: 40px;
+  padding-right: 20px;
+
+}
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 20px;
+}
+.captions {
+  font-size: 16px;
+  color: #83869a;
+  font-family:  sans-serif;
+  padding-bottom: 20px;
+  width: fit-content;
+}
+.button-three{
+  color: #f74780;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 0;
+  font-weight: bold;
+  padding-top: 20px;
+  background-color: white;
+}
